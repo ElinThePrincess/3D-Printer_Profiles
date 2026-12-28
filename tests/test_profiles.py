@@ -175,3 +175,20 @@ class Tests(unittest.TestCase):
                     ["pwsh", "-NoProfile", "-File", str(f), *args], check=True
                 )
         self.assertFalse(self.out.exists())
+        prepare(self.config, self.out, self.release, ["Filament"], False, False)
+        manifests = list(self.out.glob("*/manifest.json"))
+        if shutil.which("zsh"):
+            for f in (
+                self.release / "Update.command",
+                p.ROOT / "Scripts/Update/Update.command",
+            ):
+                subprocess.run(["zsh", str(f), *args], check=True)
+        if shutil.which("pwsh"):
+            for f in (
+                self.release / "Update.ps1",
+                p.ROOT / "Scripts/Update/Update.ps1",
+            ):
+                subprocess.run(
+                    ["pwsh", "-NoProfile", "-File", str(f), *args], check=True
+                )
+        self.assertEqual(list(self.out.glob("*/manifest.json")), manifests)

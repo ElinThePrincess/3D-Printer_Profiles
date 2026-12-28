@@ -151,7 +151,7 @@ def prepare(config, out, source, categories, dry, update):
     print(
         "Senast förberedd:",
         records[0]["version"] if records else "ingen",
-        "• Release:",
+        "| Release:",
         version,
     )
     print("Lokalt verifierade mot tidigare import:", len(known), "av", len(before))
@@ -209,7 +209,7 @@ def prepare(config, out, source, categories, dry, update):
     )
     print(dest)
     print(
-        "I Orca: File → Import → Import Configs. Välj endast Import-*.zip. Kontrollera namn före ersättning."
+        "I Orca: File > Import > Import Configs. Välj endast Import-*.zip. Kontrollera namn före ersättning."
     )
     return dest
 
