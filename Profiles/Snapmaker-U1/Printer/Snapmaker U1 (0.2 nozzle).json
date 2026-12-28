@@ -1,0 +1,19 @@
+{
+  "default_filament_profile": [
+    "Generic PLA @U1 0.2 nozzle"
+  ],
+  "default_print_profile": "0.10 Standard @Snapmaker U1 (0.2 nozzle)",
+  "from": "System",
+  "inherits": "",
+  "name": "Snapmaker U1 (0.2 nozzle)",
+  "nozzle_diameter": [
+    "0.2",
+    "0.2",
+    "0.2",
+    "0.2"
+  ],
+  "printer_model": "Snapmaker U1",
+  "printer_settings_id": "MyToolChanger 0.4 nozzle - Copy",
+  "sha256": "6a3d63334b5d749265846fea4c617be3d4fdf6a1c4a79841bd1d5836aff97b62",
+  "version": "2.3.9.0"
+}

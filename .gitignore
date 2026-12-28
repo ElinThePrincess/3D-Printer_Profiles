@@ -1,0 +1,9 @@
+.local/
+dist/
+__pycache__/
+.DS_Store
+*.orca_*
+*.zip
+*.3mf
+*.gcode
+*.info

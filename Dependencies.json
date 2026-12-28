@@ -1,0 +1,128 @@
+{
+  "Filament": {
+    "Generic PLA @U1 0.2 nozzle": {
+      "compatible_printers": [
+        "Snapmaker U1 (0.2 nozzle)"
+      ],
+      "inherits": "Generic PLA @U1 base",
+      "name": "Generic PLA @U1 0.2 nozzle"
+    },
+    "Generic PLA @U1 0.4 nozzle": {
+      "compatible_printers": [
+        "Snapmaker U1 (0.4 nozzle)"
+      ],
+      "inherits": "Generic PLA @U1 base",
+      "name": "Generic PLA @U1 0.4 nozzle"
+    },
+    "Generic PLA @U1 base": {
+      "inherits": "fdm_filament_pla_category",
+      "name": "Generic PLA @U1 base"
+    },
+    "Snapmaker PLA SnapSpeed @U1": {
+      "compatible_printers": [
+        "Snapmaker U1 (0.4 nozzle)"
+      ],
+      "inherits": "Snapmaker PLA SnapSpeed @U1 base",
+      "name": "Snapmaker PLA SnapSpeed @U1 0.4 nozzle"
+    },
+    "Snapmaker PLA SnapSpeed @U1 base": {
+      "compatible_printers": [],
+      "inherits": "fdm_filament_pla_hs_category",
+      "name": "Snapmaker PLA SnapSpeed @U1 base"
+    },
+    "fdm_filament_common": {
+      "name": "fdm_filament_common"
+    },
+    "fdm_filament_pla_category": {
+      "inherits": "fdm_filament_common",
+      "name": "fdm_filament_pla_category"
+    },
+    "fdm_filament_pla_hs_category": {
+      "inherits": "fdm_filament_common",
+      "name": "fdm_filament_pla_hs_category"
+    }
+  },
+  "Printer": {
+    "Snapmaker U1 (0.2 nozzle)": {
+      "inherits": "fdm_U1",
+      "name": "Snapmaker U1 (0.2 nozzle)",
+      "nozzle_diameter": [
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.2"
+      ]
+    },
+    "Snapmaker U1 (0.4 nozzle)": {
+      "inherits": "fdm_U1",
+      "name": "Snapmaker U1 (0.4 nozzle)",
+      "nozzle_diameter": [
+        "0.4",
+        "0.4",
+        "0.4",
+        "0.4"
+      ]
+    },
+    "fdm_U1": {
+      "inherits": "fdm_toolchanger",
+      "name": "fdm_U1",
+      "nozzle_diameter": [
+        "0.4",
+        "0.4",
+        "0.4",
+        "0.4",
+        "0.4"
+      ]
+    },
+    "fdm_klipper": {
+      "name": "fdm_klipper",
+      "nozzle_diameter": [
+        "0.4"
+      ]
+    },
+    "fdm_toolchanger": {
+      "inherits": "fdm_klipper",
+      "name": "fdm_toolchanger"
+    }
+  },
+  "Process": {
+    "0.10 Standard @Snapmaker U1 (0.2 nozzle)": {
+      "compatible_printers": [
+        "Snapmaker U1 (0.2 nozzle)"
+      ],
+      "inherits": "fdm_process_U1_0.10_nozzle_0.2",
+      "name": "0.10mm High Quality @Snapmaker U1 (0.2 nozzle)"
+    },
+    "0.20 Standard @Snapmaker U1 (0.4 nozzle)": {
+      "compatible_printers": [
+        "Snapmaker U1 (0.4 nozzle)"
+      ],
+      "inherits": "fdm_process_U1_0.20",
+      "name": "0.20mm Standard @Snapmaker U1 (0.4 nozzle)"
+    },
+    "0.20mm Standard @Snapmaker U1 (0.4 nozzle)": {
+      "compatible_printers": [
+        "Snapmaker U1 (0.4 nozzle)"
+      ],
+      "inherits": "fdm_process_U1_0.20",
+      "name": "0.20mm Standard @Snapmaker U1 (0.4 nozzle)"
+    },
+    "fdm_process_U1": {
+      "compatible_printers": [],
+      "name": "fdm_process_U1"
+    },
+    "fdm_process_U1_0.10_nozzle_0.2": {
+      "inherits": "fdm_process_U1_common",
+      "name": "fdm_process_U1_0.10_nozzle_0.2"
+    },
+    "fdm_process_U1_0.20": {
+      "inherits": "fdm_process_U1_common",
+      "name": "fdm_process_U1_0.20"
+    },
+    "fdm_process_U1_common": {
+      "compatible_printers": [],
+      "inherits": "fdm_process_U1",
+      "name": "fdm_process_U1_common"
+    }
+  }
+}
