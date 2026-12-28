@@ -1,0 +1,9 @@
+{
+  "enable_prime_tower": "0",
+  "from": "User",
+  "inherits": "0.10 Standard @Snapmaker U1 (0.2 nozzle)",
+  "is_custom_defined": "0",
+  "name": "0.10 Standard @Snapmaker U1 (0.2 nozzle) - NoPoopTower",
+  "print_settings_id": "0.10 Standard @Snapmaker U1 (0.2 nozzle) - NoPoopTower",
+  "version": "2.2.46.2"
+}
